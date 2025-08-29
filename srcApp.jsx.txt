@@ -1,0 +1,10 @@
+import React from 'react';
+
+export default function App() {
+  return (
+    <div className="text-center p-10 text-xl text-blue-600">
+      <h1>SMART MAN - Sistema de Manutenção</h1>
+      <p>Seu sistema React com Tailwind está pronto! 🎉</p>
+    </div>
+  );
+}
